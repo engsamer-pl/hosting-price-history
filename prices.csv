@@ -1,0 +1,13 @@
+host,plan,category,price_you_see_usd,price_note,renewal_usd,renewal_note,three_year_cash_usd,source_url,read_on
+Vultr,Cloud Compute 1 vCPU / 1 GB / 25 GB SSD,VPS,5.00,"flat monthly, hourly billing",5.00,"same price, no promo",180.00,https://www.vultr.com/pricing/compute/,2026-12-11
+DigitalOcean,Basic Droplet 1 GB / 1 vCPU / 25 GB SSD,VPS,6.00,"flat monthly, hourly billing",6.00,"same price, no promo",216.00,https://www.digitalocean.com/pricing/droplets,2026-12-11
+Hostinger,KVM 1 VPS / 1 vCPU / 4 GB RAM / 50 GB NVMe,VPS,6.49,"24-month term, $155.76 today",11.99,renews at $11.99/mo for 24 months,299.64,https://www.hostinger.com/vps-hosting,2026-12-11
+Hostinger,Cloud Startup / 100 websites,Cloud,7.99,"48-month term, $383.52 today",25.99,renews at $25.99/mo for 12 months,383.52,https://www.hostinger.com/cloud-hosting,2026-12-11
+Cloudways,1 GB cloud server (DigitalOcean),Cloud,20.00,"hourly billing, no lock-in",20.00,"same price, no promo",720.00,https://www.cloudways.com/en/pricing.php,2026-12-11
+WP Engine,Startup / 1 WordPress site,Managed WordPress,28.00,"billed annually, $336 today",28.00,same price on renewal,1008.00,https://wpengine.com/plans/,2026-12-11
+Kinsta,Starter / 1 WordPress install,Managed WordPress,35.00,"$0 today, $35 after the first month",35.00,"same price, $350 billed annually",1050.00,https://kinsta.com/pricing/,2026-12-11
+Lightning Base,Personal / 1 WordPress site,Managed WordPress,9.95,"billed monthly, no promo listed",9.95,"same price, no promo listed",358.20,https://lightningbase.com/pricing/,2026-12-11
+BlogVault,"Personal / 1 WordPress site, daily backups",Backup,4.13,"$49.50 first year (50% off $99), billed yearly",8.25,renews at the $99 yearly list price unless the 50% discount repeats,247.50,https://blogvault.net/pricing/,2026-12-11
+RackNerd,KVM VPS 512 MB / 1 vCore / 30 GB SSD,VPS,2.25,"$26.99 a year, billed yearly",2.25,no separate renewal price published; $26.99 a year is the only price shown,80.97,https://www.racknerd.com/kvm-vps,2026-12-11
+InterServer,Cloud VPS slice / 1 slice,VPS,3.00,"$3.00 a month, monthly billing",3.00,"same price, no promo on the page",108.00,https://www.interserver.net/vps/,2026-12-11
+ChemiCloud,Starter / 1 website,Shared,1.95,"36-month term, $70.20 today",11.95,"regular rate on their page, $11.95/mo",70.20,https://www.chemicloud.com/web-hosting/,2026-12-11
